@@ -44,4 +44,13 @@ export const caseStudies: CaseStudyInfo[] = [
     techStack: ["Multi-Agent", "ReAct", "Tool Calling", "Orchestration"],
     difficulty: "advanced",
   },
+  {
+    slug: "intentflow-edge-cloud",
+    title: "intentflow — Edge–Cloud 차량용 AI 에이전트 & AI DevOps 실전",
+    description:
+      "온디바이스 Edge NLU와 Cloud /v1/edge/query로 나눈 차량용 AI 에이전트의 Phase 0~5 실측·실패 9가지, AI DevOps 6부작 핵심 개념 매핑",
+    industry: "Automotive · AI DevOps",
+    techStack: ["Edge–Cloud", "NLU", "Graceful Degradation", "Guardrails", "Eval", "Observability"],
+    difficulty: "advanced",
+  },
 ];
