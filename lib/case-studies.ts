@@ -48,9 +48,18 @@ export const caseStudies: CaseStudyInfo[] = [
     slug: "intentflow-edge-cloud",
     title: "intentflow — Edge–Cloud 차량용 AI 에이전트 & AI DevOps 실전",
     description:
-      "온디바이스 Edge NLU와 Cloud /v1/edge/query로 나눈 차량용 AI 에이전트의 Phase 0~5 실측·실패 9가지, AI DevOps 6부작 핵심 개념 매핑",
+      "온디바이스 Edge NLU와 Cloud /v1/edge/query로 나눈 차량용 AI 에이전트의 Phase 0~9 실측·실패 9가지, AI DevOps 6부작 핵심 개념 매핑",
     industry: "Automotive · AI DevOps",
     techStack: ["Edge–Cloud", "NLU", "Graceful Degradation", "Guardrails", "Eval", "Observability"],
     difficulty: "advanced",
+  },
+  {
+    slug: "peca-daily-vocab",
+    title: "패카스쿨 일일 영단어 — 세 아이를 위한 가족 전용 영단어 앱 제작기",
+    description:
+      "교육부 기본 어휘 3,000개를 대조해 채운 34팩 3,136단어, SRS 복습, 오프라인 TTS로 만든 가족 전용 학습 앱과 운영 중 잡은 버그",
+    industry: "Education · Family",
+    techStack: ["FastAPI", "SQLite", "SRS", "Kokoro TTS", "pytest"],
+    difficulty: "intermediate",
   },
 ];

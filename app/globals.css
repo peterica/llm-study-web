@@ -48,8 +48,22 @@
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 
+/* 실측 비교 차트 색. a/b는 대상 비교, stage-1~3은 단계 순서 */
+:root {
+  --chart-measure-a: #E07800;
+  --chart-measure-b: #1A73E8;
+  --chart-measure-stage-1: #86B6EF;
+  --chart-measure-stage-2: #3987E5;
+  --chart-measure-stage-3: #184F95;
+}
+
 /* Dark mode overrides for project-specific colors */
 .dark {
+  --chart-measure-a: #D95926;
+  --chart-measure-b: #3987E5;
+  --chart-measure-stage-1: #256ABF;
+  --chart-measure-stage-2: #5598E7;
+  --chart-measure-stage-3: #B7D3F6;
   --color-surface: #1E293B;
   --color-surface-white: #0F172A;
   --color-surface-dark: #334155;

@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { caseStudies } from "@/lib/case-studies";
 import { getCaseStudyBySlug } from "@/lib/content";
 import CaseStudyShell from "@/components/case-study/CaseStudyShell";
+import { caseStudyMdxComponents } from "@/components/case-study/mdx-components";
 import MdxContent from "@/components/topic/MdxContent";
 
 interface PageProps {
@@ -31,11 +32,14 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
   const content = getCaseStudyBySlug(slug);
 
   return (
-    <main className="flex-1 px-4 py-8">
+    <main className="min-w-0 flex-1 px-4 py-8">
       <div className="mx-auto max-w-4xl">
         <CaseStudyShell caseStudy={cs}>
           {content ? (
-            <MdxContent source={content.content} />
+            <MdxContent
+              source={content.content}
+              components={caseStudyMdxComponents}
+            />
           ) : (
             <div className="rounded-lg border border-divider bg-surface p-8 text-center text-content-muted">
               <p>이 사례 연구의 콘텐츠가 준비 중입니다.</p>

@@ -108,7 +108,7 @@ Lab (N) ─── (N) System Map Node (relatedLabs)
 |------|------|------|
 | Topic | 6 | transformer, attention, embedding, similarity, rag-pipeline, kv-cache |
 | Lab | 5 (데이터), 2 (인터랙티브) | embedding-space*, chunking*, attention-weights, temperature, retrieval-comparison |
-| Case Study | 2 | internal-knowledge-bot, production-rag-system |
+| Case Study | 6 | internal-knowledge-bot, production-rag-system, code-search-assistant, multi-agent-system, intentflow-edge-cloud, peca-daily-vocab |
 | Glossary | 23 | Attention, Autoregressive, BM25, ... |
 | System Map Node | 16 | user-query, tokenizer, embedding, ... |
 
@@ -131,3 +131,4 @@ Lab (N) ─── (N) System Map Node (relatedLabs)
 ### 새 Case Study 추가
 1. `content/case-studies/{slug}.mdx` 생성 (Frontmatter + 8개 섹션)
 2. `lib/case-studies.ts`의 caseStudies 배열에 추가
+3. 본문에서 React 컴포넌트를 쓰려면 `components/case-study/mdx-components.tsx`에 등록 (선택)
