@@ -124,3 +124,42 @@ export function IntentflowCiChart() {
     />
   );
 }
+
+/** docs/PHASE15_LLM_LATENCY.md 3절, 4절 */
+export function IntentflowLatencyChart() {
+  return (
+    <MeasureComparisonChart
+      title="출력을 줄이자 빨라지고, 동시 요청의 답변도 늘었다"
+      series={[
+        { label: "이전 프롬프트", color: STAGE_1 },
+        { label: "새 프롬프트 (reply_text 생략)", color: STAGE_3 },
+      ]}
+      panels={[
+        {
+          title: "LLM 호출 지연 (ms, 낮을수록 좋음)",
+          unit: "ms",
+          max: 800,
+          rows: [{ label: "p50", values: [[735, 736], [431, 433]] }],
+        },
+        {
+          title: "LLM 답변을 받은 요청 (72건 중, 높을수록 좋음)",
+          unit: "건",
+          max: 72,
+          rows: [
+            { label: "동시 1요청", values: [71, 67] },
+            { label: "동시 2요청", values: [35, 56] },
+            { label: "동시 3요청", values: [23, 37] },
+            { label: "동시 4요청", values: [17, 27] },
+          ],
+        },
+        {
+          title: "평가 세트 정답 (305건 중, 높을수록 좋음)",
+          unit: "건",
+          max: 305,
+          rows: [{ label: "여섯 세트 합계", values: [[270, 273], [277, 282]] }],
+        },
+      ]}
+      note="qwen2.5:3b-instruct Q4_K_M, Apple M1 Pro 16GiB 한 대. p50과 정답은 여섯 세트 305건(LLM 호출 242건)을 이전 2회, 새 3회 잰 값이고 정답은 시간 제한 없이 채점했다. 답변 건수는 실제 임베딩·Weaviate를 붙인 24건 × 3회의 합계이며 동시 호출 제한은 껐다. 동시 1요청의 새 프롬프트는 다시 쟀을 때(제한 2) 71건이었다."
+    />
+  );
+}

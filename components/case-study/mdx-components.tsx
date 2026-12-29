@@ -2,6 +2,7 @@ import type { MDXRemoteProps } from "next-mdx-remote/rsc";
 import {
   IntentflowBlindSetChart,
   IntentflowCiChart,
+  IntentflowLatencyChart,
   IntentflowModelChart,
   IntentflowUnconfirmedChart,
 } from "./IntentflowCharts";
@@ -10,6 +11,7 @@ import {
 export const caseStudyMdxComponents: MDXRemoteProps["components"] = {
   IntentflowBlindSetChart,
   IntentflowCiChart,
+  IntentflowLatencyChart,
   IntentflowModelChart,
   IntentflowUnconfirmedChart,
 };
